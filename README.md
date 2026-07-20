@@ -1,6 +1,21 @@
-## Bonjour, moi c'est Aymeric 👋
-Je suis passionné 
+## Bonjour, moi c'est Aymeric et bienvnue sur mon portfolio ! 👋
 
+J'adore jouer et développer des jeux vidéos.
+
+Actuellement je créer des jeux en 2D sur Construct3, et en 3D sur Godot.
+
+Mes Projets :
+
+-
+-
+
+Mes Compétences :
+
+Godot (faible)
+
+Me contacter via :
+
+-Mon Email : aymeric.abot.2011@gmail.com 
 
 <!--
 **Aymeric0210/Aymeric0210** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
