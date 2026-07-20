@@ -1,4 +1,6 @@
-## Hi there 👋
+## Bonjour, moi c'est Aymeric 👋
+Je suis passionné 
+
 
 <!--
 **Aymeric0210/Aymeric0210** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
