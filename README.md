@@ -2,9 +2,9 @@
 
 J'adore jouer et développer des jeux vidéos.
 
-Je prend des cours de création de jeux vidéos avec a société StudioXP depuis environ 2 ans. J'aurais bientôt un certificat prouvant mon travail et mon investissement dans ce domaine, mais en attendant, je vous propose de regarder mes créations dans la partie "Mes Projets" ci-dessous.
+Je prend des cours de création de jeux vidéos avec la société StudioXP depuis environ 2 ans. J'aurais bientôt un certificat prouvant mon travail et mon investissement dans ce domaine, mais en attendant, je vous propose de regarder mes créations dans la partie "Mes Projets" ci-dessous.
 
-Actuellement je créer des jeux en 2D sur Construct3, en 3D sur Godot et Roblox.
+Actuellement je créer des jeux en 2D sur Construct3 et en 3D sur Godot.
 
 Mes Projets :
 
@@ -13,8 +13,7 @@ Mes Projets :
 
 Mes Compétences :
 
-Godot (faible)
-Luau (débutant)
+Godot : faible
 
 Me contacter via :
 
