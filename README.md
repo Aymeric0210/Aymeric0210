@@ -8,7 +8,7 @@ Actuellement je créer des jeux en 2D sur Construct3 et en 3D sur Godot.
 
 Mes Projets :
 
--
+- Cours suivis : "C:\Users\vince\Downloads\Parcours Détaillé 2025-2026 Aymeric ABOT.pdf"
 -
 
 Mes Compétences :
